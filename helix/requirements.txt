@@ -1,0 +1,15 @@
+# CipherLand - DNA-Chaos Hybrid Encryption Protocol
+# Core cryptographic libraries
+cryptography>=42.0.0
+
+# Web framework for REST API
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Additional utilities
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-cov>=4.1.0
+requests>=2.31.0
