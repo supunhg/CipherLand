@@ -1,0 +1,15 @@
+# VORTEX Protocol - Python Requirements
+#
+# VORTEX uses only Python standard library!
+# No external dependencies required.
+#
+# Minimum Python version: 3.8+
+
+# Standard library modules used:
+# - zlib (compression)
+# - base64 (encoding)
+# - struct (byte packing)
+# - argparse (CLI)
+
+# Verify Python version
+# python --version should show 3.8 or higher

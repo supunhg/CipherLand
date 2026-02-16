@@ -26,6 +26,26 @@ A revolutionary 3-layer encryption protocol combining DNA cryptography, chaos th
 
 ---
 
+### VORTEX Protocol 🌀
+
+**V**ariable **O**bfuscation through **R**otation, **T**ransformation, and **EX**tension
+
+A sophisticated multi-layer obfuscation protocol using 8 transformation stages per round.
+
+**Key Features:**
+- 🌀 Multi-round transformation (1-N rounds)
+- 🔬 Chaos theory with logistic maps
+- 🧬 DNA encoding (binary → nucleotides)
+- 🔀 Dynamic byte permutation
+- 🔄 Bitwise rotation per byte
+- 📦 Built-in compression (zlib)
+- ⚡ Deterministic and reversible
+- 🎯 No external dependencies
+
+**[Go to VORTEX →](vortex/)**
+
+---
+
 ## Project Structure
 
 ```
@@ -37,12 +57,22 @@ CipherLand/
 │   ├── README.md          # HELIX documentation
 │   └── USER_GUIDE.md      # HELIX user guide
 │
+├── vortex/                 # VORTEX protocol implementation
+│   ├── src/               # Core obfuscation engine
+│   ├── examples/          # Usage examples
+│   ├── tests/             # Test suite
+│   ├── vortex_cli.py      # Command-line interface
+│   ├── README.md          # VORTEX documentation
+│   └── USER_GUIDE.md      # VORTEX user guide
+│
 └── README.md              # This file
 ```
 
 ---
 
-## Quick Start (HELIX)
+## Quick Start
+
+### HELIX (Hybrid Encryption)
 
 ```bash
 # Navigate to HELIX directory
@@ -56,6 +86,21 @@ python run_server.py
 
 # In another terminal, run examples
 python examples\basic_example.py
+```
+
+### VORTEX (Multi-Layer Obfuscation)
+
+```bash
+# Navigate to VORTEX directory
+cd vortex
+
+# No dependencies to install! (stdlib only)
+
+# Run examples
+python examples\basic_example.py
+
+# Or use CLI
+python vortex_cli.py encrypt "Your message" --rounds 3
 ```
 
 ---
@@ -78,6 +123,7 @@ Each protocol in CipherLand provides a different balance of security, performanc
 | Protocol | Status | Description |
 |----------|--------|-------------|
 | **HELIX** | ✅ Complete | DNA-Chaos-ChaCha20 hybrid with 3-layer protection |
+| **VORTEX** | ✅ Complete | Multi-layer obfuscation with 8 transformation stages |
 | *Future protocols coming soon* | | |
 
 ---
@@ -97,7 +143,9 @@ CipherLand is an experimental project. Feel free to explore, test, and provide f
 
 ## Security Notice
 
-While CipherLand protocols use proven cryptographic primitives (ECDH, ChaCha20-Poly1305, HKDF, etc.), the overall protocol designs are experimental and should be thoroughly reviewed before production use.
+**HELIX**: While HELIX uses proven cryptographic primitives (ECDH, ChaCha20-Poly1305, HKDF, etc.), the overall protocol design is experimental and should be thoroughly reviewed before production use.
+
+**VORTEX**: VORTEX is designed for **obfuscation**, not cryptographic security. It does not provide cryptographic guarantees and should not be used for protecting sensitive data. Use proper encryption (like AES or HELIX) for sensitive information.
 
 **For production systems:**
 - Conduct security audits
@@ -113,14 +161,16 @@ MIT License - See individual protocol directories for details
 
 ---
 
-## Explore HELIX
+## Explore the Protocols
 
-Ready to dive in? Check out the **[HELIX Protocol](helix/)** for a complete encryption solution with DNA cryptography and chaos theory.
+### HELIX - Secure Encryption
+
+Ready for production-grade hybrid encryption? Check out **[HELIX Protocol](helix/)**.
 
 ```python
 from src.client import CipherLandClient
 
-# It's this simple
+# Secure encryption with DNA + Chaos + ChaCha20
 client = CipherLandClient()
 client.connect(password="secure_password")
 result = client.encrypt_text("Top secret!")
@@ -129,3 +179,18 @@ client.close()
 ```
 
 **[→ Get Started with HELIX](helix/README.md)**
+
+### VORTEX - Multi-Layer Obfuscation
+
+Want to obfuscate data through chaos? Try **[VORTEX Protocol](vortex/)**.
+
+```python
+from src.vortex_crypto import VortexCrypto
+
+# 8-stage transformation per round
+vortex = VortexCrypto()
+ciphertext = vortex.encrypt("Secret message", rounds=3)
+plaintext = vortex.decrypt(ciphertext, rounds=3)
+```
+
+**[→ Get Started with VORTEX](vortex/README.md)**
